@@ -1,0 +1,32 @@
+
+.navbar {
+    background-color: #343a40 !important;
+    padding: 15px 0;
+}
+
+.navbar a {
+    font-family: Arial, sans-serif;
+    color: white !important;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight:500;
+    padding: 10px 20px;
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+}
+
+
+/* Remove unwanted styling from container */
+nav .container {
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+
+

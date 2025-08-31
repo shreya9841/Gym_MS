@@ -1,0 +1,110 @@
+/* Reset Default Margin and Padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: url('images/plates.jpg') no-repeat center center/cover;
+}
+
+/* Form Container */
+.container {
+    background: lightgray;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Improved shadow */
+    width: 350px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Heading Styling */
+h1 {
+    color: black;
+}
+
+/* Form Styling */
+form {
+    width: 100%;
+}
+
+/* Label Styling */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-weight: bold;
+    color: black;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+/* Gender Section */
+.gender {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    margin-top: 10px;
+    gap: 10px; /* Space between radio buttons */
+}
+
+/* Fixing Spacing for Radio Buttons */
+.gender label {
+    margin-top: 0;
+    font-weight: normal;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: black;
+}
+
+div h2 {
+    margin-top: 15px;
+    font-size: 14px;
+    color: black;
+}
+
+div h2 a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+div h2 a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,91 @@
+/* Reset default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: url('images/tools.jpg')  no-repeat;   /* center center/ */
+    background-size:cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Login Container */
+.login-container {
+    background: lightgray;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Fixed shadow */
+    width: 350px;
+    text-align: center;
+}
+
+/* Heading Styling */
+h1 {
+    color: black;
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+form {
+    text-align: left;
+}
+
+/* Label Styling */
+label {
+    font-weight: bold;
+    color: black;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Input Fields */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Submit Button */
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: #333; /* Slightly lighter black */
+}
+
+/* Register Section */
+div h2 {
+    margin-top: 15px;
+    font-size: 14px;
+    color: black;
+}
+
+div h2 a {
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+div h2 a:hover {
+    text-decoration: underline;
+}

@@ -1,0 +1,90 @@
+
+body{
+    background: url("images/bgGym.jpg") no-repeat center center/cover;
+    
+}
+
+/* form-box Styling */
+.form-box {
+    max-width: 400px;
+    margin: 30px auto;
+    background-color: #fdfdfd;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.form-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 30px;
+    color: #333;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+    font-size: 20px;
+    color: #444;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.radio-group {
+    margin-top: 8px;
+    margin-bottom: 12px;
+    display: flex;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.form-submit {
+    width: 100%;
+    background-color: #007BFF;
+    color: #fff;
+    padding: 10px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.form-submit:hover {
+    background-color: #0056b3;
+}
+
+.viewmem {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.button-link {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #007BFF;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.button-link:hover {
+    background-color: #0056b3;
+}
